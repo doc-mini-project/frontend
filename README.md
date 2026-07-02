@@ -20,13 +20,12 @@
 
 ```bash
 npm install
-cp .env.example .env
 npm run dev
 ```
 
 개발 서버는 http://localhost:5173 에서 실행됩니다.
 
-백엔드 주소가 다르다면 `.env`를 수정합니다.
+백엔드 주소가 다르다면 프로젝트 루트에 `.env`를 생성합니다.
 
 ```env
 VITE_API_BASE_URL=http://localhost:8000
@@ -61,4 +60,3 @@ npm run preview
 | --- | --- | --- |
 | `POST` | `/api/process/start` | 문서 업로드 및 처리 시작 |
 | `GET` | `/api/process/{job_id}` | 진행 상태와 처리 결과 조회 |
-
